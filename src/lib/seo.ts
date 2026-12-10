@@ -475,6 +475,38 @@ export const SITE_PAGES: readonly SitePage[] = [
     priority: 0.8,
   },
   {
+    title: "Sky Glass IPTV Sports: IPTV UK Sports, Leagues & Events Guide",
+    description:
+      "Explore sports on Sky Glass IPTV, from football and cricket to F1, rugby, boxing and tennis. Learn about leagues, live channels and sports streaming in UK.!",
+    path: "/sky-glass-iptv-sports/",
+    breadcrumbs: [
+      { name: "Home", path: ROUTES.home },
+      { name: "Blog", path: ROUTES.blog },
+      {
+        name: "Sports on Sky Glass IPTV",
+        path: "/sky-glass-iptv-sports/",
+      },
+    ],
+    changeFrequency: "monthly",
+    priority: 0.8,
+  },
+  {
+    title: "Premium League on IPTV/ Skyglass IPTV: Watch EPL Live in 4K",
+    description:
+      "Explore the Premier League on Sky Glass IPTV, UK match coverage, clubs, fixtures, compatible devices and ways to check sports channel availability for fans.",
+    path: "/premier-league-on-sky-glass-iptv/",
+    breadcrumbs: [
+      { name: "Home", path: ROUTES.home },
+      { name: "Blog", path: ROUTES.blog },
+      {
+        name: "Premier League on IPTV",
+        path: "/premier-league-on-sky-glass-iptv/",
+      },
+    ],
+    changeFrequency: "monthly",
+    priority: 0.8,
+  },
+  {
     title: "Sky Glass IPTV Terms & Conditions – Subscription Rules",
     description:
       "Read the Sky Glass IPTV terms and conditions covering UK subscriptions, trials, payments, account use, service availability, refunds and cancellation.",

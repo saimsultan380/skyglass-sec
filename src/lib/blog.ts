@@ -3,6 +3,7 @@ import { NOV19_BLOG_POSTS } from "@/lib/blog-posts-nov19";
 import { NOV20_BLOG_POSTS } from "@/lib/blog-posts-nov20";
 import { NOV24_BLOG_POSTS } from "@/lib/blog-posts-nov24";
 import { NOV25_BLOG_POSTS } from "@/lib/blog-posts-nov25";
+import { DEC11_BLOG_POSTS } from "@/lib/blog-posts-dec11";
 
 export type BlogBlock =
   | { type: "p"; text: string }
@@ -36,6 +37,7 @@ export type BlogPost = {
 };
 
 export const BLOG_POSTS: readonly BlogPost[] = [
+  ...DEC11_BLOG_POSTS,
   ...NOV25_BLOG_POSTS,
   ...NOV24_BLOG_POSTS,
   ...NOV20_BLOG_POSTS,
